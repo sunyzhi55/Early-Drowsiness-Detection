@@ -1,0 +1,9 @@
+﻿__pycache__/
+*.py[cod]
+.pytest_cache/
+.test_tmp/
+test_outputs/
+artifacts/
+models/shape_predictor_68_face_landmarks.dat
+
+A Realistic Dataset and Baseline Temporal Model for Early Drowsiness Detection.pdf
